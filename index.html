@@ -3,10 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Test</title>
+    <title>Text Transformer</title>
 </head>
 <body>
-    <p id="message">Hi</p>
-    <script type="module" src="main.mjs"></script>
+    <h1>Text Transformer</h1>
+
+    <p>Enter a line of text and select a transform to apply.</p>
+
+    <form id="form" action="/" method="GET">
+        <label for="text">Text:</label>
+        <input id="input" name="input" type="text" />
+
+        <fieldset>
+            <legend>Transform</legend>
+            <div>
+                <label>
+                    <input id="transform-none" name="transform" value="none" type="radio" checked />
+                    None
+                </label>
+                <label>
+                    <input id="transform-uppercase" name="transform" value="uppercase" type="radio" />
+                    Uppercase
+                </label>
+                <label>
+                    <input id="transform-lowercase" name="transform" value="lowercase" type="radio" />
+                    Lowercase
+                </label>
+                <label>
+                    <input id="transform-camelcase" name="transform" value="camelcase" type="radio" />
+                    Camel case
+                </label>
+                <label>
+                    <input id="transform-kebabcase" name="transform" value="kebabcase" type="radio" />
+                    Kebab case
+                </label>
+                <label>
+                    <input id="transform-snakecase" name="transform" value="snakecase" type="radio" />
+                    Snake case
+                </label>
+            </div>
+        </fieldset>
+        <button type="submit">Submit</button>
+        <div>
+            <label for="output">Result:</label>
+            <output id="output" name="output" for="text">...</output>
+        </div>
+    </form>
+
+    <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.23/lodash.min.js" integrity="sha256-DKH2PDz8+ISlnyrd8XrVfHzbEzMd0T7xENnVNBlbhLI=" crossorigin="anonymous"></script>
+
+    <script src="main.js"></script>
 </body>
 </html>
