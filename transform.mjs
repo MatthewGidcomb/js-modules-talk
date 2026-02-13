@@ -1,7 +1,6 @@
-document.getElementById("form").addEventListener("submit", function (event) {
-    event.preventDefault();
-    let output = event.target.elements["input"].value;
-    switch(event.target.elements["transform"].value) {
+export default function transform(input, transform) {
+    let output = input;
+    switch(transform) {
         case "uppercase":
             output = output.toUpperCase();
             break;
@@ -18,5 +17,5 @@ document.getElementById("form").addEventListener("submit", function (event) {
             output = _.snakeCase(output);
             break;
     }
-    event.target.elements["output"].value = output;
-});
+    return output;
+}
