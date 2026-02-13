@@ -1,4 +1,6 @@
 import transform from "transform";
+import stylesheet from "./style.css" with { type: "css" };
+document.adoptedStyleSheets = [stylesheet];
 
 document.getElementById("form").addEventListener("submit", function (event) {
     event.preventDefault();

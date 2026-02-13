@@ -1,0 +1,17 @@
+body {
+    font-family: sans-serif;
+}
+
+input, output, button {
+    font-family: monospace;
+}
+
+fieldset {
+    margin: 1rem 0;
+    padding: 0.25rem 0;
+    border: none;
+}
+
+div {
+    margin: 1rem 0;
+}
