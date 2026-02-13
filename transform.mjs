@@ -1,6 +1,6 @@
-import camelCase from "./node_modules/lodash-es/camelCase.js";
-import kebabCase from "./node_modules/lodash-es/kebabCase.js";
-import snakeCase from "./node_modules/lodash-es/snakeCase.js";
+import camelCase from "lodash/camelCase";
+import kebabCase from "lodash/kebabCase";
+import snakeCase from "lodash/snakeCase";
 
 export default function transform(input, transform) {
     let output = input;

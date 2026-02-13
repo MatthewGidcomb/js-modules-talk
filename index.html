@@ -50,6 +50,17 @@
         </div>
     </form>
 
+    <script type="importmap">
+        {
+            "imports": {
+                "transform": "./transform.mjs",
+                "lodash/camelCase": "./node_modules/lodash-es/camelCase.js",
+                "lodash/kebabCase": "./node_modules/lodash-es/kebabCase.js",
+                "lodash/snakeCase": "./node_modules/lodash-es/snakeCase.js"
+            }
+        }
+    </script>
+
     <script type="module" src="main.mjs"></script>
 </body>
 </html>

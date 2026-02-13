@@ -1,4 +1,4 @@
-import transform from "./transform.mjs";
+import transform from "transform";
 
 document.getElementById("form").addEventListener("submit", function (event) {
     event.preventDefault();
