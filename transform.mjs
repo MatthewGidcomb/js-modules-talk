@@ -1,8 +1,4 @@
-import camelCase from "lodash/camelCase";
-import kebabCase from "lodash/kebabCase";
-import snakeCase from "lodash/snakeCase";
-
-export default function transform(input, transform) {
+export default async function transform(input, transform) {
     let output = input;
     switch(transform) {
         case "uppercase":
@@ -12,13 +8,12 @@ export default function transform(input, transform) {
             output = output.toLowerCase();
             break;
         case "camelcase":
-            output = camelCase(output);
-            break;
+            /* falls through */
         case "kebabcase":
-            output = kebabCase(output);
-            break;
+            /* falls through */
         case "snakecase":
-            output = snakeCase(output);
+            const { default: lodashTransform } = await import(`lodash/${transform.replace("case", "Case")}`)
+            output = lodashTransform(output);
             break;
     }
     return output;
